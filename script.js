@@ -1,9 +1,13 @@
 // ===== TYPEWRITER =====
+
 const roles = [
-    "Java • Spring Boot • Microservices",
-    "Cloud • Kubernetes • CI/CD",
-    "Data Pipelines • Kafka • SQL/NoSQL"
-  ];
+  "Cloud Platforms • Kubernetes • AWS",
+  "Deployment Automation • CI/CD • GitOps",
+  "Safe Deployments • Observability • Reliability",
+  "Java • Spring Boot • Microservices",
+  "Data Pipelines • Kafka • SQL/NoSQL"
+];
+
   const typedEl = document.getElementById("typed");
   let ridx = 0, cidx = 0, deleting = false;
   
